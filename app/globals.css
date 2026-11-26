@@ -1,0 +1,144 @@
+@import "tailwindcss";
+@import "@heroui/styles";
+
+/* Palette: warm paper, ink and violet. */
+:root,
+[data-theme="light"] {
+  --paper: #f7f6f2;
+  --ink: #27252c;
+  --muted-ink: #746b7d;
+  --violet: #7757d8;
+  --purple: #6950cb;
+  --purple-hover: #5e43ba;
+  --line: #e8e5df;
+  --card: #fff;
+  --stage: #1d1b21;
+
+  /* HeroUI theme tokens mapped onto the landing palette */
+  --background: var(--paper);
+  --foreground: var(--ink);
+  --surface: var(--card);
+  --surface-foreground: var(--ink);
+  --surface-secondary: #f1efea;
+  --default: #eeebe5;
+  --default-foreground: var(--ink);
+  --default-hover: #e6e2da;
+  --accent: var(--purple);
+  --accent-hover: var(--purple-hover);
+  --accent-foreground: #fff;
+  --muted: var(--muted-ink);
+  --border: var(--line);
+  --separator: var(--line);
+  --focus: #9877d7;
+  --field-background: #fff;
+  --radius: 10px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: Arial, Helvetica, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  user-select: none;
+}
+
+em {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 400;
+  font-style: italic;
+  color: var(--violet);
+}
+
+.eyebrow {
+  font-size: 11px;
+  line-height: 1.6;
+  letter-spacing: 1.5px;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: #776881;
+}
+
+.panel {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+}
+
+.drag-region {
+  -webkit-app-region: drag;
+}
+.drag-region button,
+.drag-region [role="tab"],
+.drag-region input {
+  -webkit-app-region: no-drag;
+}
+
+.live-dot {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--violet);
+  box-shadow: 0 0 0 4px #7757d81a;
+}
+
+.mono {
+  font-family: ui-monospace, "SF Mono", Menlo, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.scroll-y {
+  overflow-y: auto;
+  scrollbar-width: thin;
+}
+
+.field {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 5px 8px;
+  font: inherit;
+  color: inherit;
+  outline: none;
+}
+.field:focus {
+  border-color: var(--violet);
+  box-shadow: 0 0 0 3px #7757d822;
+}
+
+input.inline-edit {
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  padding: 2px 6px;
+  font: inherit;
+  color: inherit;
+  min-width: 0;
+  user-select: text;
+}
+input.inline-edit:hover {
+  border-color: var(--line);
+}
+input.inline-edit:focus {
+  outline: none;
+  border-color: var(--violet);
+  background: #fff;
+}
+
+kbd {
+  font-family: ui-monospace, Menlo, monospace;
+  font-size: 10px;
+  padding: 1px 5px;
+  border-radius: 4px;
+  border: 1px solid var(--line);
+  background: #fff;
+  color: var(--muted-ink);
+}

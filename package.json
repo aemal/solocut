@@ -1,0 +1,39 @@
+{
+  "name": "solocut",
+  "productName": "SoloCut",
+  "version": "0.1.0",
+  "private": true,
+  "description": "SoloCut: a multicam editor with clap sync, angle switching, AI cuts and ffmpeg render.",
+  "main": "electron/main.js",
+  "scripts": {
+    "dev": "concurrently -k -n next,electron \"next dev -p 3123\" \"wait-on http://localhost:3123 && cross-env ELECTRON_START_URL=http://localhost:3123 electron .\"",
+    "build": "next build",
+    "start": "next build && electron .",
+    "electron": "electron .",
+    "typecheck": "tsc --noEmit",
+    "smoke": "node scripts/smoke.mjs"
+  },
+  "dependencies": {
+    "@heroui/react": "3.2.6",
+    "@heroui/styles": "3.2.6",
+    "gsap": "3.14.2",
+    "hyperframes": "0.8.217",
+    "lucide-react": "^0.468.0",
+    "next": "16.4.3",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.0.0",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "concurrently": "^9.1.0",
+    "cross-env": "^7.0.3",
+    "electron": "^45.0.0",
+    "playwright-core": "^1.64.0",
+    "tailwindcss": "^4.0.0",
+    "typescript": "^5.9.0",
+    "wait-on": "^8.0.0"
+  }
+}
