@@ -33,7 +33,7 @@ npm start       # static build, then Electron
 
 Requires `ffmpeg` and `ffprobe` (Homebrew: `brew install ffmpeg`). The AI cut also uses `whisper-cpp` (`brew install whisper-cpp`).
 
-Not into terminals? Open the Claude desktop app, go to the Code tab, choose any folder and say: *"Install SoloCut from https://github.com/aemal/solocut-app for me, with ffmpeg and whisper-cpp, and start it. Explain each step."*
+Not into terminals? Open the Claude desktop app, go to the Code tab, choose any folder and say: *"Install SoloCut from https://github.com/aemal/solocut for me, with ffmpeg and whisper-cpp, and start it. Explain each step."*
 
 On launch it opens the last folder you used. **Open folder** picks another one. A footage folder looks like:
 
